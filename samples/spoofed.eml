@@ -1,0 +1,13 @@
+Return-Path: <x9k2@cheap-vps-host.ru>
+Authentication-Results: mx.recipient.net;
+ spf=fail smtp.mailfrom=cheap-vps-host.ru;
+ dkim=none;
+ dmarc=fail header.from=mybank.com
+From: "MyBank Security" <security@mybank.com>
+Reply-To: <support@mybank-verify.net>
+To: you@recipient.net
+Subject: Urgent: verify your account
+Date: Mon, 14 Dec 2026 03:12:00 +0000
+Message-ID: <zz81@cheap-vps-host.ru>
+
+Click here to verify your account immediately.

@@ -1,0 +1,39 @@
+Delivered-To: sushxnt@gmail.com
+Received: by 2002:a5d:4c89:0:b0:48d:e5ec:d717 with SMTP id z9csp265047wrs; Fri, 6 Nov 2026 16:59:31 -0800 (PST)
+X-Received: by 2002:a05:6214:3911:b0:91c:9002:6286 with SMTP id 6a1803df08f44-91ea96bb379mr56573216d6.24.1794013171613; Fri, 06 Nov 2026 16:59:31 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1794013171; cv=none; d=google.com; s=arc-20260327; b=jCG0VC41BrlnNr4BhUTNO5jRkoIH0xh87/xq3q6BEwhTpKgfXBKCzPlDmxVdEAA862 LEKl2CNT0Wz/ZbFSRgOu7KgGKbiB6hPPgix/7vxLbLmkYTYhcXwwCd98NAMHqHQSGN9h /WF+1Ch/mWZaAfHkw/OsOPOIBnb4/slSQnuDKp3iFVDA6cshGCDL6qB/YNUM90M8c9HV 7Hpa+3DW+M4FQft6Rc6cb5EuXQIArX9hafHsW5zO7Dm5nO7mc5KIe2VxkJL/lkjSDQD9 w3No6ECGAk8F9bo9ATfFi6med4+rnaaeL3568QXDBo6rRDG3k6AJoBDuqB4MijpTUiu6 zj+g==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327; h=content-transfer-encoding:mime-version:subject:message-id:to:from :date:dkim-signature; bh=VIgWhmVEtyz7Z7BblqduzNdUlGO+EI2gM5mdMA6dewo=; fh=LxXaourf1FcJi/075xtJBlSQDCHlKXFZ6kME4+Om/lE=; b=ElmjDvdUaB03Dxy7jOhhvyV6LxDD2vb7rTSFNub1gxdwEYXEXnJ7nM5juqBEiAfNbZ CZdFEB0lwxSR0SFYgBN7On5aPbIRb2OQwP8KoP30MbOLTRaojZVcG8W7RI4oF8wqnJ+y vAlEwNYUYqQ4ut1wLK+d+yg+YsLOtrQtNm/bBjOFdWMbApgUEwVqw7By+FC11DnVIiQ/ kJvkOEZH/iSKYk8lLga/QVeAAvNGGvUq8pOWbrRe0bulP/Kn3sGPEO2jg8K1E+40+DZk rdthhP3UhpIT8LCmT6YbiT377C2p3ava24+/qSIFL6a510CR3firDxUrnTt5+rq/jE56 tU1w==; dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; dkim=pass header.i=@github.com header.s=pf2026 header.b=SXIJa4eG; spf=pass (google.com: domain of noreply@github.com designates 192.30.252.139 as permitted sender) smtp.mailfrom=noreply@github.com; dmarc=pass (p=QUARANTINE sp=REJECT dis=NONE) header.from=github.com
+Return-Path: <noreply@github.com>
+Received: from out-40.smtp.github.com (out-40.smtp.github.com. [192.30.252.139]) by mx.google.com with ESMTPS id 6a1803df08f44-91ea69d5141si46861716d6.356.2026.11.06.16.59.31 for <sushxnt@gmail.com> (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256); Fri, 06 Nov 2026 16:59:31 -0800 (PST)
+Received-SPF: pass (google.com: domain of noreply@github.com designates 192.30.252.139 as permitted sender) client-ip=192.30.252.139;
+Authentication-Results: mx.google.com; dkim=pass header.i=@github.com header.s=pf2026 header.b=SXIJa4eG; spf=pass (google.com: domain of noreply@github.com designates 192.30.252.139 as permitted sender) smtp.mailfrom=noreply@github.com; dmarc=pass (p=QUARANTINE sp=REJECT dis=NONE) header.from=github.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=github.com; s=pf2026; t=1794013171; bh=VIgWhmVEtyz7Z7BblqduzNdUlGO+EI2gM5mdMA6dewo=; h=Date:From:To:Subject:From; b=SXIJa4eG41roVDcFhf8nJhCb6QDj3s/d6iHRU82SbsAcPPqEGgWzncBoT6RENQ5fV EStvb9E50tVwDPznUPdTbxTOKmhawb690TQ0bDHBL9E/Zn3ru1vkscZxzciCDuqIQv yhornp9juXypdnJgBlPmxHvRGwn2bruJ2hTNUVhC/X6odfrvCpU3hKuNqGDl0PeY6i XrfmUOjE7xIDnNgYjZqhbo7j7bfTLPzA4bcH0Jh9lqOjqX9lC2mPmgpc/EOlEnMJqg CCBTgwsVlQfB+VTR42H6k7dRvr7oLBpNlpZNX0qlwOVRV6CjIbzjTpIXLHJGfhPDuG 8mH03ypgEk1Bg==
+Received: from github.com (hubbernetes-node-968747b.ash1-iad.github.net [10.56.225.88]) by smtp.github.com (Postfix) with ESMTPA id 4DEAC2F01093 for <sushxnt@gmail.com>; Fri,
+  6 Nov 2026 16:59:31 -0800 (PST)
+Date: Fri, 06 Nov 2026 16:59:31 -0800
+From: GitHub <noreply@github.com>
+To: Sushant <sushxnt@gmail.com>
+Message-ID: <6aee77f34a9b9_ee1338613ac@sharedworker-754948677b-wsj2d.mail>
+Subject: [GitHub] Your coupon has expired
+Mime-Version: 1.0
+Content-Type: multipart/alternative; boundary="--==_mimepart_6aee77f3dc17_ee1338612ca"; charset=UTF-8
+Content-Transfer-Encoding: 7bit
+X-Auto-Response-Suppress: All
+
+----==_mimepart_6aee77f3dc17_ee1338612ca
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 7bit
+
+Greetings, sushxnt
+
+We're sorry to say that your coupon for GitHub Free has expired.
+
+If you'd like to continue with a paid plan, you can review your options and resubscribe: https://github.com/settings/billing/licensing
+
+If you are still a student or teacher, you may apply for a new academic discount coupon at https://education.github.com.
+
+If you feel there's been a mistake or have any questions, visit https://github.com/contact
+
+Thanks,
+The GitHub Team
